@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./your-banner-name.png" width="100%" />
+  <img src="./[your-banner-name.png](https://github.com/mohanchandagalu-prog/mohanchandagalu-prog/blob/main/Neon%20Cloud%20Computing%20Developer%20Profile.png)" width="100%" />
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=MOHAN+KUMAR+C+K" />

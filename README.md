@@ -3,30 +3,6 @@
        alt="Mohan Kumar C K Profile Banner"
        width="100%">
 </p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=MOHAN+KUMAR+C+K" />
-</p><h3 align="center">BE Computer Science (Artificial Intelligence)</h3>
-<br/>
-<!-- Header Banner -->
-
-<!-- Typing Tagline -->
-<a href="https://github.com/mohanchandagalu-prog">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+practical+Backend+%26+Web+applications;Exploring+Machine+Learning+%26+Data+Science;Learning+Cloud+Computing+%26+scalable+systems;Open+to+internships+%26+collaborations" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<!-- Social Links -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohan-mohan-1b5075390" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/mohanchandagalu-prog?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
-  </a>
-</p>
-
-</div>
 
 ---
 

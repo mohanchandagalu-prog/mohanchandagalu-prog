@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="./your-banner-name.png" width="100%" />
+</p>
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=MOHAN+KUMAR+C+K" />
 </p><h3 align="center">BE Computer Science (Artificial Intelligence)</h3>
 <br/>

@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="./Neon Cloud Computing Developer Profile.png
-" width="100%" />
+  <img src="./github-banner.png"
+       alt="Mohan Kumar C K Profile Banner"
+       width="100%">
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=MOHAN+KUMAR+C+K" />

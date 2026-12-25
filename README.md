@@ -1,5 +1,7 @@
 <div align="center">
-
+<h1 align="center">MOHAN KUMAR C K</h1>
+<h3 align="center">BE Computer Science (Artificial Intelligence)</h3>
+<br/>
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=180&section=header&text=Mohan%20Kumar%20C%20K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Student%20%E2%80%A2%20Backend%20%26%20ML%20Developer%20%E2%80%A2%20Cloud%20Enthusiast&descSize=16&descAlignY=62&descColor=bae6fd" width="100%" alt="Mohan Kumar C K Header"/>
 

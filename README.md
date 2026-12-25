@@ -1,6 +1,7 @@
 <div align="center">
 <h1 align="center">
-  <span style="color:#00BFFF;">MOHAN KUMAR C K</span>
+  <span style="color:#00BFFF;">MOHAN KUMAR C K
+  </span>
 </h1>
 <h3 align="center">BE Computer Science (Artificial Intelligence)</h3>
 <br/>

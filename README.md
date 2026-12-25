@@ -1,4 +1,3 @@
-<div align="center">
 <h1 align="center">
   <span style="color:#00BFFF;">MOHAN KUMAR C K
   </span>

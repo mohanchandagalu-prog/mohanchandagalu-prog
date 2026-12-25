@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png"
+  <img src="./github-banner.jpg"
        alt="Mohan Kumar C K Profile Banner"
        width="100%">
 </p>
